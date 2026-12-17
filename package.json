@@ -1,0 +1,20 @@
+{
+  "name": "barala-school-website",
+  "version": "1.0.0",
+  "description": "Official website and backend portal for Barala Central Public School & Hostel, Uniara (Tonk, Rajasthan).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "school-website",
+    "barala-central-public-school",
+    "uniara",
+    "vercel"
+  ],
+  "license": "MIT"
+}
